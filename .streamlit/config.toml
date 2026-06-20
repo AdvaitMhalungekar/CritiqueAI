@@ -1,0 +1,16 @@
+[server]
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+port = 7860
+
+[theme]
+base = "dark"
+primaryColor = "#6366f1"
+backgroundColor = "#0e1117"
+secondaryBackgroundColor = "#151419"
+textColor = "#F8F9FA"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

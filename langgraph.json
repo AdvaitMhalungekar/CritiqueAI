@@ -1,0 +1,9 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "codereviewbot": "./src/graph.py:app"
+  },
+  "env": ".env"
+}
